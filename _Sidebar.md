@@ -1,5 +1,7 @@
 [Página inicial](https://github.com/merci-app/whatsapp-pay-docs/wiki)
 
+[[Glossário e nomenclatura]]
+
 [[APIs]]
 
 [[Mobile]]
