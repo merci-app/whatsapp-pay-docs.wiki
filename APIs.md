@@ -1,0 +1,43 @@
+Seguem abaixo as APIs de tokenização necessárias para a integração entre WPP e o app do emissor.
+
+#### [Card information](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/get-a-card)
+Obtém o `panReferenceID` relacionado a um `cardID`.
+
+---
+
+#### [Token activation](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/update-a-pan-token-activate)
+Ativa um token.
+
+Algumas informações necessárias para executar a API são obtidas pelo *frontend* ***TODO decode activation payload***:
+- pan-reference-id
+- token-reference-id
+- deviceIndex
+- deviceID
+
+As informacões do payload `audit` são de responsabilidade do emissor.<br> 
+Devem ser informados os dados da sessão de usuário e o nome da organização (emissor).
+
+**Importante**: ao implementar esta API, o BFF deve se certificar de que o portador vinculado à sessão/bearer é o *owner* do token que está sendo ativado. Caso negativo, a operação deve ser abortada.
+
+---
+
+#### [Token list](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/list-pan-tokens)
+Obtém os tokens relacionados a um `panReferenceID`.<br>
+O parâmetro `pan-reference-id` pode ser obtido pela API Card information. TODO: make link
+
+---
+
+#### [Token details](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/get-a-pan-token)
+Obtém os detalhes de um token.
+- Param `pan-reference-id`: pode ser obtido pela API Card information. TODO: make link<br>
+- Param `token-reference-id`: pode ser obtido pela API Token list. TODO: make link<br>
+
+Ao combinar esta API com a API Token List (TODO: make link), é possível consultar o status de um cartão em cada Wallet (WPP, Apple Pay, etc).
+
+---
+
+#### APIs de *token lifecycle*
+[Token suspend](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/update-a-pan-token-suspend)<br>
+[Token unsuspend](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/update-a-pan-token-unsuspend)<br>
+[Delete token](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/delete-a-pan-token)<br>
+
