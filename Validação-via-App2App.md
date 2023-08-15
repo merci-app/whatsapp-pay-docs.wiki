@@ -10,11 +10,11 @@ Segue abaixo uma visão geral do fluxo:
 
 **1. Usuário para o WhatsApp Pay:** inicia o fluxo de ativação de cartão. Informa os dados necessários e escolhe o app do emissor como o método para validar o cartão
 
-**2. WhatsApp Pay para o app do emissor:** envia o payload para a ativação do token (TODO LINK) para o app do emissor.
+**2. WhatsApp Pay para o app do emissor:** envia o payload para a ativação do token para o app do emissor.
 
-**3. App do emissor para o BFF:** faz o decode do payload e executa a API de ativação de token do BFF
+**3. App do emissor para o BFF:** faz o [decode do payload](https://github.com/merci-app/whatsapp-pay-docs/wiki/Mobile#decodifica%C3%A7%C3%A3o-do-payload-de-ativa%C3%A7%C3%A3o-de-token) e executa a API de ativação de token do BFF
 
-**4. BFF para a API de Tokenização:** executa a API Token activate (TODO LINK)
+**4. BFF para a API de Tokenização:** executa a API [Token activate](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-activation)
 
 **5. API de Tokenização para o PNO:** executa a request para a ativação do token
 
