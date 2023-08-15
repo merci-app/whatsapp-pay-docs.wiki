@@ -11,6 +11,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS)
 
+---
+
 ## Resumo
 Este projeto contém documentação de apoio para a ativação de token no WhatsAppPay (WPP) em aplicativos Android e iOS, utilizando o método *app2app* (a2a).
 O público alvo são desenvolvedores do aplicativo do emissor (mobile e BFF).
