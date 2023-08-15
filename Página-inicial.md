@@ -9,10 +9,14 @@ Embora o projeto possa conter exemplos de código, nenhum applicativo executáve
 Este projeto não detalha a comunicação entre o app do emissor e o BFF.
 Quando necessário, essa comunicação é ilustrada em pseudo-code.
 
+---
+
 ## Pré-requisitos
 Para integrar o WPP em seu projeto, é necessário:
 - Um BFF para comunicação com o [Caradhras](https://lighthouse.dock.tech/docs/cards-and-digital-banking-api-reference/cd5e0c8aa2bc1-overview) e com a [API de Tokenização](https://lighthouse.dock.tech/docs/pier-pro-api-reference/ijtq2e0c2h8rd-about-tokenization-api)
 - Requisitar setup para a Dock
+
+---
 
 ## Setup - informações relevantes
 Algumas informações que fazem parte do setup executado pela Dock são utilizadas ao longo da implementação, conforme segue:
@@ -33,7 +37,11 @@ Nesta documentação, utilizaremos as seguintes informações de exemplo:
 - Host (iOS): token-activation
 - Custom URL (iOS): `bank-app://token-activation/a2a|1234567890`
 
+---
+
 ## Estrutura
+
+---
 
 ## Glossário e nomenclara
 
