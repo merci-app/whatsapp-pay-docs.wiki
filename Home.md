@@ -18,7 +18,7 @@ Este projeto contém documentação de apoio para a ativação de token no Whats
 
 O público alvo são desenvolvedores do aplicativo do emissor, tanto mobile quanto *backend for frontend* (BFF).
 
-Embora o projeto possa conter exemplos de código, nenhum applicativo executável ou código executável é gerado.
+Embora o projeto possa conter exemplos de código, nenhum applicativo executável ou código compilável é gerado.
 
 Este projeto não detalha a comunicação entre o app do emissor e o BFF.
 Quando necessário, essa comunicação é ilustrada em pseudo-code.
