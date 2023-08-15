@@ -29,7 +29,7 @@ class App2AppActivity : Activity()
 A activity criada acima precisa ser configurada com o `intent-filter` demandado pelo WPP.<br>
 O nome da `action` do `intent-filter` deve ser declarado como `application_id.a2a`.
 
-Utilizando as configurações de exemplo (TODO make link), a activity deve ser declarada no *manifest* conforme segue:
+Utilizando as [configurações de exemplo](https://github.com/merci-app/whatsapp-pay-docs/wiki#setup---informa%C3%A7%C3%B5es-relevantes), a activity deve ser declarada no *manifest* conforme segue:
 
 
 ```
@@ -84,9 +84,9 @@ fun decode(payloadBase64: String?): App2AppActivationPayload? {
 ---
 
 ### 3) Executar a API de ativação de token
-Com as informações obtidas nos passo 2, o próximo passo é executar a API de ativação de token (TODO make link).
+Com as informações obtidas nos passo 2, o próximo passo é se comunicar com o BFF para que o mesmo execute a [API de ativação de token [(https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-activation).
 
-Observaçao: antes de executar a API de tokenização, uma boa prática e apresentar uma tela pedindo a confirmação do usuário e requisitar autenticação com senha/biometria.
+Observaçao: antes de prosseguir com esta etapa, uma boa prática e apresentar uma tela pedindo a confirmação do usuário e requisitar autenticação com senha/biometria.
 
 ---
 
