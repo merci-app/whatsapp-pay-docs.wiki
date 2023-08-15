@@ -12,14 +12,14 @@ Seguem abaixo as etapas para implementar a ativação de token WPP + App2App@iOS
 <img src="https://github.com/merci-app/whatsapp-pay-docs/blob/main/iOS_url_type.png" alt="iOS URL Type setup"/>
 <br>
 
-Importante: as informações devem respeitar as configurações do setup (TODO: referência ao setup).
+Importante: as informações devem respeitar as [configurações do setup](https://github.com/merci-app/whatsapp-pay-docs/wiki#setup---informa%C3%A7%C3%B5es-relevantes).
 
 ---
 
 ### 2) Tratamento de URL de ativação de token
 No `AppDelegate`, é necessário implementar o tratamento das URLs configuradas no passo anterior, conforme explicado [aqui](https://developer.apple.com/documentation/xcode/defining-a-custom-url-scheme-for-your-app#Handle-incoming-URLs).
 
-Tendo como exemplo as configurações de exemplo (TODO make link), a url que o WPP irá abrir será:<br>
+Tendo como exemplo as [configurações de exemplo](https://github.com/merci-app/whatsapp-pay-docs/wiki#setup---informa%C3%A7%C3%B5es-relevantes), a url que o WPP irá abrir será:<br>
 `bank-app://token-activation/a2a?a2apayload=...&wpcallback=...`<br>
 
 E o tratamento de URL pode ser implementado da seguinte forma:<br>
