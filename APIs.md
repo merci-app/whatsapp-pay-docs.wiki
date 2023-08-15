@@ -23,14 +23,14 @@ Devem ser informados os dados da sessão de usuário e o nome da organização (
 
 #### [Token list](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/list-pan-tokens)
 Obtém os tokens relacionados a um `panReferenceID`.<br>
-O parâmetro `pan-reference-id` pode ser obtido pela API Card information. TODO: make link
+O parâmetro `pan-reference-id` pode ser obtido pela API Card information.
 
 ---
 
 #### [Token details](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/get-a-pan-token)
 Obtém os detalhes de um token.
-- Param `pan-reference-id`: pode ser obtido pela API Card information. TODO: make link<br>
-- Param `token-reference-id`: pode ser obtido pela API Token list. TODO: make link<br>
+- Param `pan-reference-id`: pode ser obtido pela API Card information.<br>
+- Param `token-reference-id`: pode ser obtido pela API Token list.<br>
 
 Ao combinar esta API com a API Token List (TODO: make link), é possível consultar o status de um cartão em cada Wallet (WPP, Apple Pay, etc).
 
