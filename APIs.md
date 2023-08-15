@@ -1,4 +1,4 @@
-Seguem abaixo as APIs de tokenização necessárias para a integração entre WPP e o app do emissor.
+Seguem abaixo as APIs de tokenização necessárias para a integração entre WPP e o app do emissor e que devem ser acessíveis via [BFF](https://github.com/merci-app/whatsapp-pay-docs/wiki/Gloss%C3%A1rio-e-nomenclatura#bff).
 
 #### [Card information](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/get-a-card)
 Obtém o `panReferenceID` relacionado a um `cardID`.
