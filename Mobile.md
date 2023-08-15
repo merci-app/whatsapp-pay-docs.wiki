@@ -20,4 +20,4 @@ Após decodificação, a string contém um JSON com os dados necessários para e
 
 --------
 
-Para mais informações, acesse a documentação específica para [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS).
+Para mais informações, acesse a documentação para [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS).
