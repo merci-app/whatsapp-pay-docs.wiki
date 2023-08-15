@@ -1,4 +1,4 @@
-Após o usuário informar os dados do cartão que deseja adicionar no WhatsApp Pay, é necessário validar se o usuário é o owner do cartão.
+Após o usuário informar os dados do cartão que deseja adicionar no WhatsApp Pay, é necessário validar se o mesmo é o owner do cartão.
 
 Essa validação pode ser feita de várias maneiras: OTP (SMS ou email), Central de atendimento e App2App, entre outras.
 
