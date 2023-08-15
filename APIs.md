@@ -30,7 +30,7 @@ O parâmetro `pan-reference-id` pode ser obtido pela API Card information.
 #### [Token details](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/get-a-pan-token)
 Obtém os detalhes de um token.
 - Param `pan-reference-id`: pode ser obtido pela API [Card information](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information).<br>
-- Param `token-reference-id`: pode ser obtido pela API Token list.<br>
+- Param `token-reference-id`: pode ser obtido pela API [Token list](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information).<br>
 
 Ao combinar esta API com a API [Token List](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-list), é possível consultar o status de um cartão em cada Wallet (WPP, Apple Pay, etc).
 
