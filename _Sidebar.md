@@ -2,7 +2,7 @@
 
 [[Glossário e nomenclatura]]
 
-[[Ativação de token via App2App]](https://github.com/merci-app/whatsapp-pay-docs/wiki/Valida%C3%A7%C3%A3o-via-App2App)
+[Ativação de token via App2App](https://github.com/merci-app/whatsapp-pay-docs/wiki/Valida%C3%A7%C3%A3o-via-App2App)
 
 [[APIs]]
 
