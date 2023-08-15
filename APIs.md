@@ -32,7 +32,7 @@ Obtém os detalhes de um token.
 - Param `pan-reference-id`: pode ser obtido pela API Card information.<br>
 - Param `token-reference-id`: pode ser obtido pela API Token list.<br>
 
-Ao combinar esta API com a API Token List (TODO: make link), é possível consultar o status de um cartão em cada Wallet (WPP, Apple Pay, etc).
+Ao combinar esta API com a API [Token List](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-list), é possível consultar o status de um cartão em cada Wallet (WPP, Apple Pay, etc).
 
 ---
 
