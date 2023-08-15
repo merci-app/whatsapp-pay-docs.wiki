@@ -1,4 +1,3 @@
-# Android
 No Android, o WPP transmite os dados para o app do emissor através de um [intent](https://developer.android.com/reference/android/content/Intent).<br>
 O app do emissor responde utilizando [Activity.setResult](https://developer.android.com/reference/android/app/Activity#setResult(int)).
 
