@@ -14,7 +14,7 @@ Segue abaixo uma visão geral do fluxo:
 
 **3. App do emissor para o BFF:** faz o [decode do payload](https://github.com/merci-app/whatsapp-pay-docs/wiki/Mobile#decodifica%C3%A7%C3%A3o-do-payload-de-ativa%C3%A7%C3%A3o-de-token) e executa a API de ativação de token do BFF
 
-Para mais informações sobre como fazer o decode em cada plataforma, consulte a documentação [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android#2-decode-do-payload-de-ativa%C3%A7%C3%A3o-de-token) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS#3-decode-do-payload-de-ativa%C3%A7%C3%A3o-de-token).
+Para mais informações sobre como fazer o decode em cada plataforma, consulte a documentação [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android#1-criar-uma-activity-para-tratar-o-intent-enviado-pelo-wpp) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS#2-tratamento-de-url-de-ativa%C3%A7%C3%A3o-de-token).
 
 **4. BFF para a API de Tokenização:** executa a API [Token activate](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-activation)
 
