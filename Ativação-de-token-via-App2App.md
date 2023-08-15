@@ -32,4 +32,4 @@ Para mais informações sobre como retornar o resultado da operação em cada pl
 
 ---
 
-Informação relevante: a notificação de ativação de cartão do PNO (ex.: visa) para o *wallet provider* (ex.: WPP) é **assíncrona**. Dessa forma, pode acontecer que o cartão permaneça como "não verificado" por algum tempo mesmo após a conclusão do fluxo de ativação.
+Informação relevante: a notificação de ativação de cartão do PNO (ex.: Visa) para o *wallet provider* (ex.: WPP) é **assíncrona**. Dessa forma, pode acontecer que o cartão permaneça como "não verificado" por algum tempo mesmo após a conclusão do fluxo de ativação.
