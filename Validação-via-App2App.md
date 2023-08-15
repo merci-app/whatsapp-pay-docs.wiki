@@ -27,3 +27,5 @@ Para mais informações sobre como fazer o decode em cada plataforma, consulte a
 **8. BFF para o app do emissor:** retorna o resultado da operação
 
 **9. App do emissor para o WhatsApp Pay:** retorna o resultado da operação
+
+Para mais informações sobre como retornar o resultado da operação em cada plataforma, consulte a documentação [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android#4-enviar-resultado-para-o-wpp) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS#5-abrir-a-url-de-callback).
