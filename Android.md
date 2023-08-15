@@ -84,7 +84,7 @@ fun decode(payloadBase64: String?): App2AppActivationPayload? {
 ---
 
 ### 3) Executar a API de ativação de token
-Com as informações obtidas nos passo 2, o próximo passo é se comunicar com o BFF para que o mesmo execute a [API de ativação de token](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-activation).
+Com as informações obtidas na etapa 2, o próximo passo é se comunicar com o BFF para que o mesmo execute a [API de ativação de token](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-activation).
 
 Observaçao: antes de prosseguir com esta etapa, uma boa prática e apresentar uma tela pedindo a confirmação do usuário e requisitar autenticação com senha/biometria.
 
