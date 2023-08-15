@@ -9,7 +9,7 @@ Seguem abaixo as etapas para implementar a ativação de token WPP + App2App@iOS
 É necessário configurar o *URL type* que será usado pelo WPP para enviar o payload de ativação de token, dentro da aba *Info* do target do aplicativo, conforme imagem abaixo:
 <br>
 <br>
-<img src="iOS_url_type.png" alt="iOS URL Type setup"/>
+<img src="https://github.com/merci-app/whatsapp-pay-docs/blob/main/iOS_url_type.png" alt="iOS URL Type setup"/>
 <br>
 
 Importante: as informações devem respeitar as configurações do setup (TODO: referência ao setup).
