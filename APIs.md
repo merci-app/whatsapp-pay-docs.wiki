@@ -8,7 +8,7 @@ Obtém o `panReferenceID` relacionado a um `cardID`.
 #### [Token activation](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/update-a-pan-token-activate)
 Ativa um token.
 
-Algumas informações necessárias para executar a API são obtidas pelo *frontend* ***TODO decode activation payload***:
+Algumas informações necessárias para executar a API são obtidas pelo [*mobile*](https://github.com/merci-app/whatsapp-pay-docs/wiki/Mobile#decodifica%C3%A7%C3%A3o-do-payload-de-ativa%C3%A7%C3%A3o-de-token):
 - pan-reference-id
 - token-reference-id
 - deviceIndex
