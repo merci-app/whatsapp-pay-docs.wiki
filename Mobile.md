@@ -1,7 +1,7 @@
 # Mobile
 
 ### Considerações gerais
-Quando o usuário é direcionado para o aplicativo do emissor responsável por ativar o token pelo fluxo app2app (TODO criar link), é necessário validar se existe uma sessão de usuário ativa. 
+Quando o usuário é direcionado para o aplicativo do emissor responsável por ativar o token pelo fluxo [app2app](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#token-list), é necessário validar se existe uma sessão de usuário ativa. 
 Caso negativo, o fluxo de autenticação deve ser iniciado.
 
 ### Decodificação do payload de ativação de token
@@ -22,4 +22,4 @@ Após decodificação, a string contém um JSON com os dados necessários para e
 
 --------
 
-Acesse a documentação específica para Android (TODO: link) e iOS (TODO: link).
+Acesse a documentação específica para [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS).
