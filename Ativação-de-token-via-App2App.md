@@ -29,3 +29,7 @@ Para mais informações sobre como fazer o decode em cada plataforma, consulte a
 **9. App do emissor para o WhatsApp Pay:** retorna o resultado da operação
 
 Para mais informações sobre como retornar o resultado da operação em cada plataforma, consulte a documentação [Android](https://github.com/merci-app/whatsapp-pay-docs/wiki/Android#4-enviar-resultado-para-o-wpp) e [iOS](https://github.com/merci-app/whatsapp-pay-docs/wiki/iOS#5-abrir-a-url-de-callback).
+
+---
+
+Informação relevante: a notificação de ativação de cartão do PNO (ex.: visa) para o *wallet provider* (ex.: WPP) é **assíncrona**. Dessa forma, pode acontecer que o cartão permaneça como "não verificado" por algum tempo mesmo após a conclusão do fluxo de ativação.
