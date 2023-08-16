@@ -1,5 +1,10 @@
 Seguem abaixo as APIs de tokenização necessárias para a integração entre WPP e o app do emissor e que devem ser acessíveis via [BFF](https://github.com/merci-app/whatsapp-pay-docs/wiki/Gloss%C3%A1rio-e-nomenclatura#bff).
 
+#### [Get cards](https://lighthouse.dock.tech/docs/cards-and-digital-banking-api-reference/6dda177136f02-get-cards)
+Obtém os detalhes de um cartão.
+
+---
+
 #### [Card information](https://lighthouse.dock.tech/docs/pier-pro-api-reference/apis/tokenization-v3/operations/get-a-card)
 Obtém o `panReferenceID` relacionado a um `cardID`.
 
@@ -17,7 +22,7 @@ Algumas informações necessárias para executar a API são obtidas pelo [*mobil
 As informacões do payload `audit` são de responsabilidade do emissor.<br> 
 Devem ser informados os dados da sessão de usuário e o nome da organização (emissor).
 
-**Importante:**
+**Importante:**<br>
 Ao implementar esta API, o BFF deve se certificar de que o portador vinculado à sessão/bearer é o *owner* do token que está sendo ativado.<br>
 Caso negativo, a operação deve ser abortada.<br>
 Para isso, pode-se seguir os seguintes passos
