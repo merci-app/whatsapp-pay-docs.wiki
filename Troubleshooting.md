@@ -15,13 +15,13 @@ Para solucionar o problema acima, a abordagem mais comum é o app consumidor (Wh
 
 No entanto, tendo em vista a grande quantidade de aplicativos que implementam a funcionalidade de ativação de cartão WhatsAppPay@app2app, é pouco provável que a abordagem acima seja utilizada pelo WhatsApp.
 
-É mais provável que o WhatsApp demande que os aplicativos consumidos (Dock) implementem uma action ou authority específica, conforme explicado [aqui](https://developer.android.com/training/package-visibility/declaring#intent-filter-signature) e [aqui](https://developer.android.com/training/package-visibility/declaring#provider-authority).
+É mais provável que o WhatsApp demande que os aplicativos de emissores implementem uma *action* ou *authority* específica, conforme explicado [aqui](https://developer.android.com/training/package-visibility/declaring#intent-filter-signature) e [aqui](https://developer.android.com/training/package-visibility/declaring#provider-authority).
 
 Até Agosto de 2023, porém, a documentação disponível (Visa Token Service Banking App Based Authentication Integration Guide) não aborda esse tema. 
 
 Dessa forma, não é possível implementar esta solução. Existe, porém, a possibilidade de implementar um *workaround*, conforme explicado a seguir.
 
-### Workaround
+### *Workaround*
 Ao configurar o app do emissor como um *handler* de alguma intenção utilizada pelo WhatsApp, como, por exemplo, envio de texto, o mesmo fica visível para o WhatsApp. Mais detalhes [aqui](https://developer.android.com/training/package-visibility/declaring#intent-filter-signature).
 
 O exemplo abaixo mostra como implementar a solução:
@@ -54,6 +54,6 @@ class TextSharingActivity : AppCompatActivity() {
 
 ```
 
-Esse workaround tem o efeito colateral de fazer com que o app do emissor seja exibido como um app que trata o envio de textos.
+Esse *workaround* tem o efeito colateral de fazer com que o app do emissor seja exibido como um app que trata o envio de textos.
 
-Observação: caso o app do emissor já tenha uma activity com as configurações acima para o recebimento de textos, o workaround acima não é necessário.
+Observação: caso o app do emissor já tenha uma activity com as configurações acima para o recebimento de textos, o *workaround* acima não é necessário.
