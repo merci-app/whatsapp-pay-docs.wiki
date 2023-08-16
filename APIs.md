@@ -26,8 +26,9 @@ Devem ser informados os dados da sessão de usuário e o nome da organização (
 Ao implementar esta API, o BFF deve se certificar de que o portador vinculado à sessão/bearer é o *owner* do token que está sendo ativado. Caso negativo, a operação deve ser abortada.<br>
 
 Para isso, pode-se seguir os passos a seguir:
-- Obter o `idCard` a partir do `pan-reference-id`, utilizando a API [Card information](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information) ou [Token List](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information) para 
-- [Carregar os detalhes do cartão](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#get-cards) e verificar se o `idPessoa` é igual ao vinculado à sessão ativa
+1. Obter o `idCard` a partir do `pan-reference-id`, utilizando a API [Card information](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information) ou [Token List](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information)
+2. [Carregar os detalhes do cartão](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#get-cards) e verificar se o `idPessoa` é igual ao vinculado à sessão ativa
+3. Executar outras validações antifraude adequadas
 
 ---
 
