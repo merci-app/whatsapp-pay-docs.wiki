@@ -18,8 +18,8 @@ As informacões do payload `audit` são de responsabilidade do emissor.<br>
 Devem ser informados os dados da sessão de usuário e o nome da organização (emissor).
 
 **Importante:**
-Ao implementar esta API, o BFF deve se certificar de que o portador vinculado à sessão/bearer é o *owner* do token que está sendo ativado.
-Caso negativo, a operação deve ser abortada.
+Ao implementar esta API, o BFF deve se certificar de que o portador vinculado à sessão/bearer é o *owner* do token que está sendo ativado.<br>
+Caso negativo, a operação deve ser abortada.<br>
 Para isso, pode-se seguir os seguintes passos
 - Obter o `idCard` a partir do `pan-reference-id`, utilizando a API [Card information](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information) ou [Token List](https://github.com/merci-app/whatsapp-pay-docs/wiki/APIs#card-information) para 
 - Carregar os detalhes do cartão e verificar se o `idPessoa` é igual ao vinculado à sessão ativa
