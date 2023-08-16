@@ -40,7 +40,7 @@ Devem ser informados os dados da sessão de usuário e o nome da organização (
 **Observação:**<br>
 Ao ativar o token para WPP, é necessário também ativar o device.<br>
 Para isso, é preciso adicionar `operationType=deviceBinding` como *query param*.<br>
-Assim, a URL fica `pans/{pan-reference-id}/tokens/{token-reference-id}/activate?operationType=deviceBinding`
+Assim, a URL fica `pans/{pan-reference-id}/tokens/{token-reference-id}/activate?operationType=deviceBinding`.
 
 **Importante:**<br>
 Ao implementar esta API, o BFF deve se certificar de que o portador vinculado à sessão/bearer é o *owner* do token que está sendo ativado. Caso negativo, a operação deve ser abortada.<br>
