@@ -37,7 +37,7 @@ Algumas informações necessárias para executar a API são obtidas pelo [*mobil
 As informacões do payload `audit` são de responsabilidade do emissor.<br> 
 Devem ser informados os dados da sessão de usuário e o nome da organização (emissor).
 
-*Observação:*<br>
+**Observação:**<br>
 Ao ativar o token para WPP, é necessário também ativar o device. Para tanto, é necessário adicionar `operationType=deviceBinding` como *query param*.
 
 **Importante:**<br>
