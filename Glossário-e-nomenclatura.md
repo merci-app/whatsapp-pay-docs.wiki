@@ -10,7 +10,7 @@ Outros métodos de autorização incluem OTP (SMS, Email) e Call center.
 #### BFF
 Backend for frontend, é a api que o aplicativo do emissor se comunica para realizar as operações.
 
-#### Emissor
+#### Emissor / Issuer
 É o responsável pela emissão dos instrumentos de pagamento/cartões e por oferecer crédito ao portador. É a entidade que se relaciona diretamente com o portador vinculado ao contrato de prestação de serviço.
 
 #### PAN (Primary Account Number)
