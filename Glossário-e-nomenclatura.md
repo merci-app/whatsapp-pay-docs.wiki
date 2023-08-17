@@ -7,7 +7,7 @@ Outros métodos de autorização incluem OTP (SMS, Email) e Call center.
 #### Aplicativo do [emissor](https://github.com/merci-app/whatsapp-pay-docs/wiki/Gloss%C3%A1rio-e-nomenclatura#emissor--issuer)
 É o aplicativo de propriedade do emissor que se comunica com o WPP. Em geral, é um aplicativo de banco ou de conta digital.
 
-#### BFF
+#### BFF / Backend
 Backend for frontend, é a api que o aplicativo do emissor se comunica para realizar as operações.
 
 #### Emissor / Issuer
