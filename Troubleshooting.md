@@ -8,7 +8,7 @@ A opção de validar o cartão via app2app fica desabilitada em dispositivos com
 ### Contexto
 Tudo indica que o WhatsApp utiliza [esta função](https://developer.android.com/reference/android/content/pm/PackageManager#getInstalledApplications(int)) para detectar se o aplicativo do emissor está instalado ou não.
 
-A partir do Android 11, porém, a política de consulta de apps instalados no dispositivo ficou mais restrita, conforme explicado [aqui](https://developer.android.com/training/package-visibility). Dessa forma, sem configurações adicionais, o app do emissor não está visível como estando instalado para o WhatsApp.
+A partir do Android 11, porém, a política de consulta de apps instalados no dispositivo ficou mais restrita, conforme explicado [aqui](https://developer.android.com/training/package-visibility). Dessa forma, sem configurações adicionais, o app do emissor não consta como instalado para o WhatsApp.
 
 ### Solução recomendada - indisponível
 Para solucionar o problema acima, a abordagem mais comum é o app consumidor (WhatsApp), explicitar quais aplicativos ele deseja ter acesso a consultar se estão instalados ou não, conforme explicado [aqui](https://developer.android.com/training/package-visibility/declaring#package-name).
