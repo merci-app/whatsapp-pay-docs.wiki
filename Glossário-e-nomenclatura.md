@@ -17,7 +17,7 @@ Backend for frontend, é a api que o aplicativo do emissor se comunica para real
 Cartões são identificados por um número conhecido por PAN, que é o número de pagamento de cartão ou simplesmente número de cartão.
 
 #### PAN reference ID
-Identificador exclusivo do PAN do token da carteira digital na rede do cartão. Um PAN pode ter vários PAN reference IDs vinculados.
+Identificador exclusivo do PAN do token da carteira digital na rede do cartão.
 
 #### PNO
 Payment network operator (Visa, Mastercard)
