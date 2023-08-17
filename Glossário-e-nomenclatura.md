@@ -4,7 +4,7 @@
 É um método de ativação de token, no qual o aplicativo da wallet digital (ex.: WPP, Google Pay, etc) direciona o usuário para o aplicativo do banco, que é responsável por executar a ativação.
 Outros métodos de autorização incluem OTP (SMS, Email) e Call center.
 
-#### Aplicativo do [emissor](https://github.com/merci-app/whatsapp-pay-docs/wiki/Gloss%C3%A1rio-e-nomenclatura#emissor)
+#### Aplicativo do [emissor](https://github.com/merci-app/whatsapp-pay-docs/wiki/Gloss%C3%A1rio-e-nomenclatura#emissor--issuer)
 É o aplicativo de propriedade do emissor que se comunica com o WPP. Em geral, é um aplicativo de banco ou de conta digital.
 
 #### BFF
