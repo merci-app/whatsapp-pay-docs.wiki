@@ -101,7 +101,7 @@ Dessa forma, o fluxo de ativação de token é encerrado e o controle retorna pa
 
 Pseudo-code dos passos 4 e 5:
 ```
-// Call BFF API that execute Token activation (TODO MAKE link)
+// Call BFF API that execute Token activation
 ActivateToken(payload: App2AppTokenActivationPayload) { result in
   switch result {
     case .failure(let error):
